@@ -1,0 +1,1 @@
+This is a sample footer containing the keyword "password", that should be considered a credential.
